@@ -1,0 +1,6 @@
+{
+  "name": "Dream World Video Market",
+  "description": "A cinematic dark video marketplace where creators and buyers worldwide upload, preview, buy, and download original videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
